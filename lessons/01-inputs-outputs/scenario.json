@@ -1,0 +1,18 @@
+{
+  "scanMs": 100,
+  "durationMs": 3000,
+  "steps": [
+    { "at": 500, "set": { "Button": true } },
+    { "at": 1500, "set": { "Button": false } },
+    { "at": 2030, "set": { "Button": true } },
+    { "at": 2060, "set": { "Button": false } }
+  ],
+  "show": ["Button", "Lamp"],
+  "expect": [
+    { "at": 400, "Lamp": false },
+    { "at": 500, "Lamp": true },
+    { "at": 1400, "Lamp": true },
+    { "at": 1500, "Lamp": false },
+    { "at": 2100, "Lamp": false }
+  ]
+}

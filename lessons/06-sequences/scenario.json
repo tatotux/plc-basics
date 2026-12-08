@@ -1,0 +1,19 @@
+{
+  "scanMs": 10,
+  "durationMs": 18000,
+  "steps": [
+    { "at": 0, "set": { "Run": true } },
+    { "at": 16500, "set": { "Run": false } }
+  ],
+  "show": ["Run", "Step", "Red", "Green", "Yellow"],
+  "expect": [
+    { "at": 3990, "Red": true, "Green": false },
+    { "at": 4000, "Red": false, "Green": true },
+    { "at": 7000, "Green": false, "Yellow": true },
+    { "at": 8000, "Yellow": false, "Red": true },
+    { "at": 12000, "Green": true },
+    { "at": 15000, "Yellow": true },
+    { "at": 16000, "Red": true },
+    { "at": 16500, "Red": false, "Green": false, "Yellow": false, "Step": 0 }
+  ]
+}

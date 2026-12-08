@@ -1,0 +1,140 @@
+{
+  "scanMs": 10,
+  "durationMs": 9500,
+  "steps": [
+    {
+      "at": 1000,
+      "set": {
+        "PartSensor": true
+      }
+    },
+    {
+      "at": 1200,
+      "set": {
+        "PartSensor": false
+      }
+    },
+    {
+      "at": 2000,
+      "set": {
+        "PartSensor": true
+      }
+    },
+    {
+      "at": 2200,
+      "set": {
+        "PartSensor": false
+      }
+    },
+    {
+      "at": 3000,
+      "set": {
+        "PartSensor": true
+      }
+    },
+    {
+      "at": 3200,
+      "set": {
+        "PartSensor": false
+      }
+    },
+    {
+      "at": 4000,
+      "set": {
+        "PartSensor": true
+      }
+    },
+    {
+      "at": 4200,
+      "set": {
+        "PartSensor": false
+      }
+    },
+    {
+      "at": 5000,
+      "set": {
+        "PartSensor": true
+      }
+    },
+    {
+      "at": 5200,
+      "set": {
+        "PartSensor": false
+      }
+    },
+    {
+      "at": 6000,
+      "set": {
+        "PartSensor": true
+      }
+    },
+    {
+      "at": 6200,
+      "set": {
+        "PartSensor": false
+      }
+    },
+    {
+      "at": 7500,
+      "set": {
+        "Reset": true
+      }
+    },
+    {
+      "at": 7700,
+      "set": {
+        "Reset": false
+      }
+    },
+    {
+      "at": 8500,
+      "set": {
+        "PartSensor": true
+      }
+    },
+    {
+      "at": 8700,
+      "set": {
+        "PartSensor": false
+      }
+    }
+  ],
+  "show": [
+    "PartSensor",
+    "Reset",
+    "Count",
+    "BatchDone"
+  ],
+  "final": [
+    "Edges",
+    "WrongCount"
+  ],
+  "expect": [
+    {
+      "at": 4500,
+      "Count": 4,
+      "BatchDone": false
+    },
+    {
+      "at": 5000,
+      "Count": 5,
+      "BatchDone": true
+    },
+    {
+      "at": 6500,
+      "Count": 6,
+      "BatchDone": true
+    },
+    {
+      "at": 7500,
+      "Count": 0,
+      "BatchDone": false
+    },
+    {
+      "at": 9000,
+      "Count": 1,
+      "Edges": 7,
+      "WrongCount": 140
+    }
+  ]
+}

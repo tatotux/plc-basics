@@ -1,0 +1,23 @@
+{
+  "scanMs": 10,
+  "durationMs": 15000,
+  "steps": [
+    { "at": 1000, "set": { "StairButton": true } },
+    { "at": 1300, "set": { "StairButton": false } },
+    { "at": 8000, "set": { "HighTemp": true } },
+    { "at": 9000, "set": { "HighTemp": false } },
+    { "at": 10000, "set": { "HighTemp": true } },
+    { "at": 14000, "set": { "HighTemp": false } }
+  ],
+  "show": ["StairButton", "StairLight", "HighTemp", "Alarm", "Horn"],
+  "expect": [
+    { "at": 1000, "StairLight": true },
+    { "at": 6290, "StairLight": true },
+    { "at": 6300, "StairLight": false },
+    { "at": 8990, "Alarm": false },
+    { "at": 11990, "Alarm": false },
+    { "at": 12000, "Alarm": true, "Horn": true },
+    { "at": 13000, "Alarm": true, "Horn": false },
+    { "at": 14000, "Alarm": false }
+  ]
+}

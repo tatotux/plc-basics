@@ -1,0 +1,22 @@
+{
+  "scanMs": 10,
+  "durationMs": 7000,
+  "steps": [
+    { "at": 0, "set": { "GuardClosed": true } },
+    { "at": 1000, "set": { "LeftHand": true } },
+    { "at": 2000, "set": { "RightHand": true } },
+    { "at": 3000, "set": { "GuardClosed": false } },
+    { "at": 4000, "set": { "GuardClosed": true } },
+    { "at": 5000, "set": { "LeftHand": false } },
+    { "at": 6000, "set": { "RightHand": false } }
+  ],
+  "show": ["LeftHand", "RightHand", "GuardClosed", "Press", "UseBothHands", "GuardOpen"],
+  "expect": [
+    { "at": 1000, "Press": false, "UseBothHands": true },
+    { "at": 2000, "Press": true, "UseBothHands": false },
+    { "at": 3000, "Press": false, "GuardOpen": true },
+    { "at": 4000, "Press": true, "GuardOpen": false },
+    { "at": 5000, "Press": false, "UseBothHands": true },
+    { "at": 6000, "UseBothHands": false }
+  ]
+}

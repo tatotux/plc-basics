@@ -1,0 +1,27 @@
+{
+  "name": "plc-basics",
+  "version": "1.0.0",
+  "description": "Learn PLC programming for free: 8 lessons and a tiny Structured Text simulator in Node.js. No expensive software.",
+  "license": "MIT",
+  "author": "Eduardo Uribe (https://github.com/tatotux)",
+  "homepage": "https://github.com/tatotux/plc-basics#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tatotux/plc-basics.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tatotux/plc-basics/issues"
+  },
+  "keywords": ["plc", "iec-61131-3", "structured-text", "ladder-logic", "siemens", "education", "automation"],
+  "type": "module",
+  "bin": {
+    "plc-sim": "src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "lessons": "node src/cli.mjs --all"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

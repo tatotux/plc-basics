@@ -1,0 +1,24 @@
+{
+  "scanMs": 10,
+  "durationMs": 8000,
+  "steps": [
+    { "at": 0, "set": { "Raw": 512 } },
+    { "at": 1000, "set": { "Raw": 300 } },
+    { "at": 2000, "set": { "Raw": 150 } },
+    { "at": 3000, "set": { "Raw": 400 } },
+    { "at": 4000, "set": { "Raw": 850 } },
+    { "at": 5000, "set": { "Raw": 600 } },
+    { "at": 6000, "set": { "Raw": 1000 } },
+    { "at": 7000, "set": { "Raw": 700 } }
+  ],
+  "show": ["Raw", "Level", "Pump", "HighAlarm"],
+  "expect": [
+    { "at": 0, "Level": 50.05, "Pump": false },
+    { "at": 2000, "Level": 14.66, "Pump": true },
+    { "at": 3000, "Pump": true },
+    { "at": 4000, "Pump": false },
+    { "at": 5000, "Pump": false },
+    { "at": 6000, "HighAlarm": true },
+    { "at": 7000, "HighAlarm": false }
+  ]
+}

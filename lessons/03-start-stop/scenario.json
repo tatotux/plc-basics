@@ -1,0 +1,23 @@
+{
+  "scanMs": 10,
+  "durationMs": 7000,
+  "steps": [
+    { "at": 1000, "set": { "Start": true } },
+    { "at": 1200, "set": { "Start": false } },
+    { "at": 3000, "set": { "Stop": true } },
+    { "at": 3200, "set": { "Stop": false } },
+    { "at": 5000, "set": { "Start": true, "Stop": true } },
+    { "at": 5500, "set": { "Start": false, "Stop": false } },
+    { "at": 6500, "set": { "Stop": true } },
+    { "at": 6700, "set": { "Stop": false } }
+  ],
+  "show": ["Start", "Stop", "Motor", "RsMotor", "SrMotor"],
+  "expect": [
+    { "at": 1000, "Motor": true, "RsMotor": true, "SrMotor": true },
+    { "at": 2000, "Motor": true, "RsMotor": true, "SrMotor": true },
+    { "at": 3000, "Motor": false, "RsMotor": false, "SrMotor": false },
+    { "at": 5000, "Motor": false, "RsMotor": false, "SrMotor": true },
+    { "at": 6000, "Motor": false, "RsMotor": false, "SrMotor": true },
+    { "at": 6500, "SrMotor": false }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scanMs": 10,
+  "durationMs": 19000,
+  "steps": [
+    { "at": 0, "set": { "Auto": true, "SoilRaw": 400 } },
+    { "at": 2000, "set": { "SoilRaw": 800 } },
+    { "at": 5000, "set": { "SoilRaw": 500 } },
+    { "at": 7000, "set": { "SoilRaw": 900 } },
+    { "at": 18000, "set": { "Auto": false } }
+  ],
+  "show": ["Auto", "SoilRaw", "Pump", "SensorFault"],
+  "expect": [
+    { "at": 1000, "Pump": false },
+    { "at": 2000, "Pump": true },
+    { "at": 5000, "Pump": false },
+    { "at": 7000, "Pump": true },
+    { "at": 16990, "Pump": true, "SensorFault": false },
+    { "at": 17000, "Pump": false, "SensorFault": true },
+    { "at": 18000, "SensorFault": false }
+  ]
+}
